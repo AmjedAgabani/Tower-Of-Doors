@@ -1,10 +1,9 @@
 const path = require('path');
 const HtmlWebpackPlugin = require('html-webpack-plugin');
-const { CleanWebpackPlugin } = require('clean-webpack-plugin');
 
 module.exports = {
     devServer: {
-        contentBase: './dist',
+        static: './dist',
         hot: true
     },
     devtool: 'inline-source-map',
@@ -15,12 +14,12 @@ module.exports = {
 
     output: {
         chunkFilename: '[name].bundle.js',
+        clean: true,
         filename: '[name].bundle.js',
         path: path.resolve(__dirname, 'dist'),
         publicPath: '/',
     },
     plugins: [
-        new CleanWebpackPlugin(),
         new HtmlWebpackPlugin({
             title: 'Output Management',
         }),

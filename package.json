@@ -22,15 +22,17 @@
   },
   "homepage": "https://github.com/AmjedAgabani/Tower-Of-Doors-2-webpack#readme",
   "devDependencies": {
-    "clean-webpack-plugin": "^3.0.0",
-    "express": "^4.17.1",
-    "html-webpack-plugin": "^3.2.0",
-    "webpack": "^4.41.2",
-    "webpack-cli": "^3.3.10",
-    "webpack-dev-middleware": "^3.7.2",
-    "webpack-dev-server": "^3.9.0"
+    "express": "^5.3.0",
+    "html-webpack-plugin": "^5.6.8",
+    "webpack": "^5.113.0",
+    "webpack-cli": "^7.3.3",
+    "webpack-dev-middleware": "^8.8.0",
+    "webpack-dev-server": "^6.2.1"
   },
   "dependencies": {
-    "lodash": "^4.17.15"
+    "lodash": "^4.18.1"
+  },
+  "overrides": {
+    "css-what": "^8.1.0"
   }
 }
